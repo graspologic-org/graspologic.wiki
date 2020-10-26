@@ -1,4 +1,4 @@
-# Status meeting 10-26-2020
+# Status meeting 10.26.2020
 - TODO: see if we can make meeting open to everyone in graspologic teams
     - TODO: add alex to weekly meetings
 - scikit-network
