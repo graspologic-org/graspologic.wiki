@@ -1,0 +1,2 @@
+- Meeting notes
+   - [10-26-2020](https://github.com/microsoft/graspologic/wiki/Status-meeting-10.26.2020)
