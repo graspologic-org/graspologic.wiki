@@ -6,7 +6,7 @@ The following is a non-exhaustive list of the primary contributors to `graspolog
 Contribute and review code mostly for the matching submodule, occasionally for embedding submodule.
 
 ### Anton Alyakin (@alyakin314)
-Anton Alyakin is an Assistant Research Engineer at Johns Hopkins University. His primary contributions to `graspologic` are within `align` and `inference` modules. Ask him anything about those.
+Anton is an Assistant Research Engineer at Johns Hopkins University. His primary contributions to `graspologic` are within `align` and `inference` modules. Ask him anything about those.
 
 ### Benjamin Pedigo (@bdpedigo)
 
