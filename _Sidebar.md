@@ -1,2 +1,3 @@
 - Meeting notes
-   - [10-26-2020](https://github.com/microsoft/graspologic/wiki/Status-meeting-10.26.2020)
+   - [10-26-2020](Status-meeting-10.26.2020)
+   - [10-10-2020](Planning-Meeting-2020-10-27)
