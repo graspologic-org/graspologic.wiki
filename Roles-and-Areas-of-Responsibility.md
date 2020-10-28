@@ -20,3 +20,6 @@ Dwayne Pryce is a Software Engineer at Microsoft Research. His primary contribut
 
 ### Jaewon Chung (@j1c)
 Maintainer and developer for `graspologic`. Responsible for reviewing code contributions, merging pull requests, and making decisions on API
+
+### Nick Caurvina (@nyecarr)
+Nick is a Software Engineer at Microsoft Research. Ask Nick about the network embeddings and their application to business problems.
