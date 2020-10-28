@@ -9,7 +9,7 @@ Contribute and review code mostly for the matching submodule, occasionally for e
 Anton is an Assistant Research Engineer at Johns Hopkins University. His primary contributions to `graspologic` are within `align` and `inference` modules. Ask him anything about those.
 
 ### Benjamin Pedigo (@bdpedigo)
-Ben is a PhD student at Johns Hopkins University in the NeuroData lab. Ask Ben about network model fitting and sampling, clustering, and spectral embedding. Ben is also happy to hear how we can improve our tutorials.
+Ben is a PhD student at Johns Hopkins University in the NeuroData lab. Ask Ben about network model fitting and sampling, clustering, and spectral embedding (`.models`, `.simulations`, `.cluster`, and `.embed`, respectfully). Ben is also happy to hear how we can improve our tutorials.
 
 
 ### Carolyn Buractaon (@carolyncb)
