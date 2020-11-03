@@ -1,6 +1,6 @@
 The following is a non-exhaustive list of the primary contributors to `graspologic` and their roles and areas of responsibilities. Please feel free to use this list to `@` specific contributors in your issues or pull requests that seem to line up best with your issue! 
 
-## Contributors
+## Core Contributors
 
 ### Ali Saad-Eldin (@asaadeldin11)
 Contribute and review code mostly for the matching submodule, occasionally for embedding submodule.
