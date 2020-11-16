@@ -1,0 +1,15 @@
+- PR process
+    - down to only a single reviewer
+- should we switch over where docs are hosted? [Link](https://github.com/microsoft/graspologic/pull/522#issuecomment-721313934)
+    - TODO: create an issue for exploring the read-the-docs PR previews, release specific builds, etc.
+- type checking
+    - sklearn 
+    - there is some library for decorating and doing type checking based on `typing`
+- layout stuff that is inbound
+    - internal partners need this stuff soon
+    - multiple layers of... abstraction? detail?
+- graspologic org?
+    - RFC
+        - Request for comment
+        - spec everything out ahead of time
+    - how would this work for NDD?
