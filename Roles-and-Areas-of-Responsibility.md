@@ -3,7 +3,7 @@ The following is a non-exhaustive list of the primary contributors to `graspolog
 ## Core Contributors
 
 ### Ali Saad-Eldin (@asaadeldin11)
-Ali is a Masters Student at Johns Hopkins University. He contributes and reviews code mostly for the `matching` and `embedding` modules. 
+Ali is a Masters Student at Johns Hopkins University. He contributes and reviews code mostly for the `match` and `embed` modules. 
 
 ### Anton Alyakin (@alyakin314)
 Anton is an Assistant Research Engineer at Johns Hopkins University. His primary contributions to `graspologic` are within `align` and `inference` modules. Ask him anything about those.
