@@ -11,7 +11,7 @@ Uninstalling `umap` and `umap-learn`, then reinstalling `umap-learn` fixes this 
 Unfortunately, there is no fix if you wish to have both `umap` and `umap-learn` in the same project.
 
 ### Conda Usage
-Instructions for using `graspologic` with `conda` provided by @rajpratyush!
+Instructions for using `graspologic` with `conda` provided by [@rajpratyush](https://github.com/rajpratyush)!
 
 #### Step 1: Check if conda is installed in your path.
 
