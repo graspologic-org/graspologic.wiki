@@ -1,0 +1,10 @@
+- Create release notes
+  - Should be easy to do from the PR titles
+  - Do this via a PR into `dev`
+- Merge `dev` -> `main`
+  - Just a simple PR from `dev` to `main` via GitHub online should do it
+  - In the past there have been weird merge conflicts but we think we have fixed that now
+- Bump version in `dev`
+  - Increment at least the bugfix counter, e.g. `2.0.0` -> `2.0.1`
+  - Done via simple PR into `dev`
+  - This is so that future pre-releases will respect the right version
