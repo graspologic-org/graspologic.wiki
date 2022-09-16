@@ -8,3 +8,5 @@
   - Increment at least the bugfix counter, e.g. `2.0.0` -> `2.0.1`
   - Done via simple PR into `dev`
   - This is so that future pre-releases will respect the right version
+- Cut a release for PyPI
+  - (TODO)
