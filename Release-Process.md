@@ -3,6 +3,7 @@
   - Do this via a PR into `dev`
 - Merge `dev` -> `main`
   - Just a simple PR from `dev` to `main` via GitHub online should do it
+  - Should select "Rebase and merge" as the 
   - In the past there have been weird merge conflicts but we think we have fixed that now
 - Cut a release for PyPI
   - This should happen automatically with the automated pipeline, but ONLY if the build succeeds on all counts
