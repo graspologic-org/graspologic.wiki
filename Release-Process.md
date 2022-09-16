@@ -1,4 +1,4 @@
-- Create release notes
+- Create [release notes](https://github.com/microsoft/graspologic/blob/dev/docs/reference/release.rst)
   - Should be easy to do from the PR titles
   - Do this via a PR into `dev`
 - Merge `dev` -> `main`
