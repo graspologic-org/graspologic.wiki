@@ -3,8 +3,8 @@
   - Do this via a PR into `dev`
 - Merge `dev` -> `main`
   - Just a simple PR from `dev` to `main` via GitHub online should do it
-  - Should select "Rebase and merge" as the may of merging this PR ![image](https://user-images.githubusercontent.com/25714207/190712606-19b08da9-7b40-4fbf-b603-352637c275bd.png)
-  - In the past there have been weird merge conflicts but we think we have fixed that now
+  - Should select "Squash and merge" as the may of merging this PR ![image](https://user-images.githubusercontent.com/25714207/190712606-19b08da9-7b40-4fbf-b603-352637c275bd.png)
+  - In the past there have been weird merge conflicts but we think we have fixed that now - I believe the rebase and merge made things wonky
 - Cut a release for PyPI
   - This should happen automatically with the automated pipeline, but ONLY if the build succeeds on all counts
 - Bump version in `dev`
